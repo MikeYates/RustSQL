@@ -37,3 +37,7 @@ For every timed workload capture operations or transactions per second, p50/p95/
 - Use [PostgreSQL pgbench](https://www.postgresql.org/docs/current/pgbench.html) as a baseline tool and use the same load driver and workload definition against both engines once the required driver behavior works.
 
 **First deliverable:** a reproducible PostgreSQL baseline plus a shared correctness and benchmark contract. RustSQL's first performance claim comes only after the same workloads pass on both engines.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to report issues, share benchmark results, or submit a pull request. RustSQL is licensed under [Apache License 2.0](LICENSE).
